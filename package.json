@@ -15,7 +15,7 @@
   "dependencies": {
     "@actions/core": "^1.10.1",
     "md-2-json": "^2.0.0",
-    "octokit": "^3.1.1",
+    "octokit": "^3.1.2",
     "xml-escape": "^1.1.0"
   },
   "scripts": {
